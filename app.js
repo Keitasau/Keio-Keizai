@@ -460,6 +460,12 @@ const App = {
       this.sessionCorrect = 0;
       this.setupQuiz();
       this.showScreen('screen-quiz');
+      // 画面遷移完了後に1問目を読み上げる（showScreen直後はspeechSynthesisが
+      // ブラウザ内部でキャンセルされる場合があるため、遷移後に改めて発火させる）
+      const firstWord = this.sessionWords[0];
+      if (firstWord) {
+        setTimeout(() => this.speak(firstWord.word), 600);
+      }
     }
   },
 
@@ -616,7 +622,9 @@ const App = {
       }
     }, 1000);
 
-    if (this.sessionMode === 'listening') {
+    // リスニング：2問目以降はrenderQuizから再生。
+    // 1問目はstartPhase側の600msタイマーが担当（showScreen後に確実に再生するため）。
+    if (this.sessionMode === 'listening' && this.sessionIndex > 0) {
       setTimeout(() => this.speak(w.word), 300);
     }
   },
