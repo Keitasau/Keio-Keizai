@@ -1,0 +1,2687 @@
+[
+  {
+    "id": 1,
+    "word": "wage",
+    "pos": "n.",
+    "meaning": "賃金；労働報酬",
+    "example": "The debate over raising the minimum wage has divided economists and business leaders for decades.",
+    "translation": "最低賃金引き上げをめぐる議論は、経済学者と経営者の間で数十年にわたり意見が分かれている。",
+    "etymology": "wage（古仏語 wagier「誓って支払う」）→ 労働に対して約束して支払うもの",
+    "derivatives": [
+      "wages (pl.)",
+      "wage gap",
+      "minimum wage",
+      "wage earner"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 2,
+    "word": "employer",
+    "pos": "n.",
+    "meaning": "雇用者；使用者",
+    "example": "Many employers struggle to find workers who combine technical skills with strong communication abilities.",
+    "translation": "多くの雇用者は、技術的スキルとコミュニケーション能力を兼ね備えた人材の確保に苦心している。",
+    "etymology": "em-「中に」+ ploy「配置する」→ 人を配置・使役する側",
+    "derivatives": [
+      "employee (n.)",
+      "employment (n.)",
+      "employ (v.)",
+      "self-employed (adj.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 3,
+    "word": "salary",
+    "pos": "n.",
+    "meaning": "給料；俸給",
+    "example": "Her annual salary increased significantly after she was promoted to a managerial position.",
+    "translation": "管理職に昇進した後、彼女の年収は大幅に上がった。",
+    "etymology": "sal-「塩」→ 古代ローマで塩が給料として支払われたことに由来",
+    "derivatives": [
+      "salaried (adj.)",
+      "salary scale",
+      "salary cap",
+      "remuneration (n.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 4,
+    "word": "corporate",
+    "pos": "adj.",
+    "meaning": "企業の；法人の",
+    "example": "Corporate social responsibility has become a central concern for many large multinational firms.",
+    "translation": "企業の社会的責任は、多くの大規模多国籍企業にとって中心的な課題となっている。",
+    "etymology": "corpus「体」→ 人が集まってひとつの「体」を成す法人",
+    "derivatives": [
+      "corporation (n.)",
+      "corporately (adv.)",
+      "corporate tax",
+      "corporate governance"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 5,
+    "word": "productivity",
+    "pos": "n.",
+    "meaning": "生産性",
+    "example": "Flexible working hours have been shown to improve employee productivity in many industries.",
+    "translation": "柔軟な勤務時間制度は、多くの産業で従業員の生産性向上に効果があることが示されている。",
+    "etymology": "pro-「前へ」+ duc-「導く」→ 前へ生み出す力の度合い",
+    "derivatives": [
+      "productive (adj.)",
+      "productively (adv.)",
+      "unproductive (adj.)",
+      "output (n.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 6,
+    "word": "manufacturer",
+    "pos": "n.",
+    "meaning": "製造業者；メーカー",
+    "example": "Several domestic manufacturers relocated their factories overseas to reduce labor costs.",
+    "translation": "国内製造業者の数社は、人件費削減のために工場を海外に移転させた。",
+    "etymology": "manu-「手」+ facture「作る」→ 手で物を作る人・会社",
+    "derivatives": [
+      "manufacture (v.",
+      "n.)",
+      "manufacturing (n.)",
+      "manufactured (adj.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 7,
+    "word": "laborer",
+    "pos": "n.",
+    "meaning": "労働者；肉体労働者",
+    "example": "Immigrant laborers often took the most physically demanding jobs that others were unwilling to do.",
+    "translation": "移民労働者はしばしば、他の人々が敬遠する最も肉体的に過酷な仕事に就いた。",
+    "etymology": "labor（ラテン語「苦労・作業」）→ 肉体的作業を行う人",
+    "derivatives": [
+      "labor (n.",
+      "v.)",
+      "labor force",
+      "skilled labor",
+      "unskilled labor"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 8,
+    "word": "unskilled",
+    "pos": "adj.",
+    "meaning": "非熟練の；技能を要しない",
+    "example": "Unskilled workers are most vulnerable to job losses caused by increasing factory automation.",
+    "translation": "非熟練労働者は、工場の自動化進展による失業リスクに最もさらされやすい。",
+    "etymology": "un-「否定」+ skilled「熟練した」→ 専門技能を持たない",
+    "derivatives": [
+      "skilled (adj.)",
+      "skill (n.)",
+      "deskilled (adj.)",
+      "semi-skilled (adj.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 9,
+    "word": "inexperienced",
+    "pos": "adj.",
+    "meaning": "経験不足の；未熟な",
+    "example": "Inexperienced workers often require additional training before they can work independently.",
+    "translation": "経験不足の労働者は、独立して働けるようになる前に追加研修が必要なことが多い。",
+    "etymology": "in-「否定」+ experienced「経験豊富な」→ 経験が十分でない",
+    "derivatives": [
+      "experienced (adj.)",
+      "experience (n.",
+      "v.)",
+      "inexperience (n.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 10,
+    "word": "freeter",
+    "pos": "n.",
+    "meaning": "フリーター（非正規就労の若者）",
+    "example": "The number of freeters in Japan rose sharply during the economic stagnation of the 1990s.",
+    "translation": "日本のフリーターの数は、1990年代の経済停滞期に急増した。",
+    "etymology": "free + Arbeiter（独「労働者」）→ 日本発の語で非正規就労者を指す",
+    "derivatives": [
+      "part-timer (n.)",
+      "precarious worker",
+      "gig worker",
+      "NEET"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 1
+  },
+  {
+    "id": 11,
+    "word": "childcare",
+    "pos": "n.",
+    "meaning": "育児；保育",
+    "example": "Affordable childcare is essential for enabling parents, especially mothers, to remain in the workforce.",
+    "translation": "手頃な保育サービスは、親、特に母親が労働力として働き続けるために不可欠である。",
+    "etymology": "child + care → 子どもの世話・養育全般",
+    "derivatives": [
+      "caregiver (n.)",
+      "daycare (n.)",
+      "parental leave",
+      "childcare leave"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 12,
+    "word": "caregiver",
+    "pos": "n.",
+    "meaning": "介護者；育児担当者",
+    "example": "Many caregivers struggle to balance their responsibilities at home with demands in the workplace.",
+    "translation": "多くの介護者は、家庭での責任と職場での要求を両立させることに苦労している。",
+    "etymology": "care「世話」+ giver「与える人」→ 介護・育児など世話をする人",
+    "derivatives": [
+      "caregiving (n.)",
+      "care (n.",
+      "v.)",
+      "caretaker (n.)",
+      "carer (n.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 13,
+    "word": "precarious",
+    "pos": "adj.",
+    "meaning": "不安定な；危うい",
+    "example": "Many young workers find themselves in precarious employment with no job security or benefits.",
+    "translation": "多くの若い労働者が、雇用保障や福利厚生のない不安定な雇用状態に置かれている。",
+    "etymology": "prec-「祈る」→ 他者の意志次第で変わる不安定な状況",
+    "derivatives": [
+      "precariously (adv.)",
+      "precariousness (n.)",
+      "precarity (n.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 14,
+    "word": "outsource",
+    "pos": "v.",
+    "meaning": "外注する；アウトソーシングする",
+    "example": "Many technology companies outsource their customer service operations to reduce overhead costs.",
+    "translation": "多くのテクノロジー企業は、間接費削減のためにカスタマーサービス業務を外注している。",
+    "etymology": "out-「外部」+ source「調達」→ 外部に業務を委託する",
+    "derivatives": [
+      "outsourcing (n.)",
+      "in-house (adj.)",
+      "subcontract (v.)",
+      "offshore (v.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 15,
+    "word": "remuneration",
+    "pos": "n.",
+    "meaning": "報酬；給与；賃金",
+    "example": "The committee reviewed the remuneration packages of senior executives at major corporations.",
+    "translation": "委員会は、大手企業の上級幹部の報酬体系を見直した。",
+    "etymology": "re-「返して」+ munus「義務・贈り物」→ 労働の対価として返されるもの",
+    "derivatives": [
+      "remunerate (v.)",
+      "remunerative (adj.)",
+      "compensation (n.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 16,
+    "word": "telework",
+    "pos": "n.",
+    "meaning": "テレワーク；在宅勤務",
+    "example": "The widespread adoption of telework during the pandemic permanently changed how many companies operate.",
+    "translation": "コロナ禍でのテレワーク普及は、多くの企業の働き方を永続的に変えた。",
+    "etymology": "tele-「遠く」+ work「働く」→ 離れた場所から働く形態",
+    "derivatives": [
+      "remote work",
+      "telecommute (v.)",
+      "work-from-home",
+      "hybrid work"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 17,
+    "word": "disparity",
+    "pos": "n.",
+    "meaning": "格差；不均衡；相違",
+    "example": "The wage disparity between male and female workers remains a persistent social problem.",
+    "translation": "男女間の賃金格差は、依然として根強い社会問題として残っている。",
+    "etymology": "dis-「否定」+ par「等しい」→ 等しくない状態・差",
+    "derivatives": [
+      "disparate (adj.)",
+      "disparity in",
+      "income disparity",
+      "gender disparity"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 18,
+    "word": "flexibility",
+    "pos": "n.",
+    "meaning": "柔軟性；融通性",
+    "example": "Greater flexibility in working hours has been shown to reduce employee stress and improve retention rates.",
+    "translation": "労働時間のより大きな柔軟性は、従業員のストレスを低減し定着率を改善することが示されている。",
+    "etymology": "flex-「曲げる」→ 状況に応じて曲げることができる性質",
+    "derivatives": [
+      "flexible (adj.)",
+      "flexibly (adv.)",
+      "inflexible (adj.)",
+      "adaptability (n.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 19,
+    "word": "compensation",
+    "pos": "n.",
+    "meaning": "補償；賃金・報酬",
+    "example": "Workers who suffer injuries on the job are entitled to receive compensation from their employers.",
+    "translation": "仕事中に負傷した労働者は、雇用者から補償を受ける権利がある。",
+    "etymology": "com-「共に」+ pensare「はかる・支払う」→ 損失や労働を釣り合わせるために支払うもの",
+    "derivatives": [
+      "compensate (v.)",
+      "compensatory (adj.)",
+      "overcompensate (v.)"
+    ],
+    "topic": "Labor Lagoon",
+    "topicJp": "労働・雇用",
+    "day": 2
+  },
+  {
+    "id": 20,
+    "word": "percentage",
+    "pos": "n.",
+    "meaning": "割合；パーセンテージ",
+    "example": "A growing percentage of households in developed countries depend on two incomes to make ends meet.",
+    "translation": "先進国では、家計を成り立たせるために共働きに頼る世帯の割合が増加している。",
+    "etymology": "per「ごとに」+ cent「100」→ 100分のいくつかを示す割合",
+    "derivatives": [
+      "percent (n.)",
+      "proportion (n.)",
+      "ratio (n.)",
+      "per capita"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 2
+  },
+  {
+    "id": 21,
+    "word": "fairness",
+    "pos": "n.",
+    "meaning": "公正さ；公平性",
+    "example": "Questions of fairness in taxation lie at the heart of many political debates about wealth distribution.",
+    "translation": "課税における公正さの問題は、富の分配をめぐる多くの政治的議論の核心にある。",
+    "etymology": "fair（古英語 fæger「適切な」）→ 偏りのない適切さ",
+    "derivatives": [
+      "fair (adj.)",
+      "fairly (adv.)",
+      "unfair (adj.)",
+      "unfairness (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 22,
+    "word": "spending",
+    "pos": "n.",
+    "meaning": "支出；出費",
+    "example": "Government spending on public education has declined as a share of GDP in many countries.",
+    "translation": "多くの国で、公教育への政府支出がGDP比で減少している。",
+    "etymology": "spend（ラテン語 expendere「はかりで量る」）→ お金・時間を使い出すこと",
+    "derivatives": [
+      "spend (v.)",
+      "expenditure (n.)",
+      "government spending",
+      "overspend (v.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 23,
+    "word": "unequal",
+    "pos": "adj.",
+    "meaning": "不平等な；不均等な",
+    "example": "An unequal distribution of wealth can undermine social cohesion and long-term economic growth.",
+    "translation": "富の不平等な分配は、社会的結束と長期的な経済成長を損なう可能性がある。",
+    "etymology": "un-「否定」+ equal「等しい」→ 等しくない",
+    "derivatives": [
+      "equality (n.)",
+      "inequality (n.)",
+      "equally (adv.)",
+      "egalitarian (adj.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 24,
+    "word": "investment",
+    "pos": "n.",
+    "meaning": "投資；出資",
+    "example": "Long-term investment in public infrastructure creates jobs and supports sustainable economic development.",
+    "translation": "公共インフラへの長期投資は雇用を生み出し、持続可能な経済発展を支える。",
+    "etymology": "in-「中に」+ vest「置く」→ 将来のために資金を置く行為",
+    "derivatives": [
+      "invest (v.)",
+      "investor (n.)",
+      "return on investment",
+      "divest (v.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 25,
+    "word": "economist",
+    "pos": "n.",
+    "meaning": "経済学者",
+    "example": "Several prominent economists have argued that a universal basic income could reduce poverty effectively.",
+    "translation": "著名な経済学者数名が、ベーシックインカム導入が貧困を効果的に削減できると主張している。",
+    "etymology": "eco-「家・環境」+ -nomist「管理する人」→ 資源配分を研究・分析する人",
+    "derivatives": [
+      "economics (n.)",
+      "economic (adj.)",
+      "economically (adv.)",
+      "economy (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 26,
+    "word": "statistic",
+    "pos": "n.",
+    "meaning": "統計（値）；統計的事実",
+    "example": "The statistics revealed a dramatic increase in income inequality over the past two decades.",
+    "translation": "統計データは、過去20年間の所得格差の劇的な拡大を示していた。",
+    "etymology": "stat-「立つ・状態」→ 数値として立ち現れる状態の記録",
+    "derivatives": [
+      "statistics (n.)",
+      "statistical (adj.)",
+      "statistically (adv.)",
+      "statistician (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 27,
+    "word": "taxation",
+    "pos": "n.",
+    "meaning": "課税；税制",
+    "example": "Progressive taxation, where higher earners pay more, is designed to reduce economic inequality.",
+    "translation": "高所得者ほど多く払う累進課税は、経済的不平等の縮小を目的として設計されている。",
+    "etymology": "tax（ラテン語 taxare「評価する」）→ 国家が評価して課す金銭負担",
+    "derivatives": [
+      "tax (n.",
+      "v.)",
+      "taxpayer (n.)",
+      "taxable (adj.)",
+      "tax burden"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 28,
+    "word": "inheritance",
+    "pos": "n.",
+    "meaning": "遺産；継承；相続",
+    "example": "Critics argue that large inheritance transfers concentrate wealth among a small elite across generations.",
+    "translation": "批評家は、多額の遺産相続が世代を超えて富を少数のエリート層に集中させると主張する。",
+    "etymology": "in-「中に」+ herit「相続人」→ 親から引き継ぐ財産・性質",
+    "derivatives": [
+      "inherit (v.)",
+      "inherited (adj.)",
+      "heir (n.)",
+      "hereditary (adj.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 29,
+    "word": "dominant",
+    "pos": "adj.",
+    "meaning": "支配的な；優勢な",
+    "example": "A dominant culture can suppress minority languages and erode local traditions over time.",
+    "translation": "支配的な文化は少数言語を圧迫し、地域の伝統を時間とともに侵食することがある。",
+    "etymology": "domin-「主人・支配」→ 他を制して上に立つ",
+    "derivatives": [
+      "dominance (n.)",
+      "dominate (v.)",
+      "domination (n.)",
+      "predominant (adj.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 30,
+    "word": "maximize",
+    "pos": "v.",
+    "meaning": "最大化する；極大にする",
+    "example": "Companies often try to maximize short-term profit at the expense of long-term environmental sustainability.",
+    "translation": "企業はしばしば、長期的な環境持続可能性を犠牲にして短期利益を最大化しようとする。",
+    "etymology": "maxim-「最大の」+ -ize「〜にする」→ 最大限に引き上げる",
+    "derivatives": [
+      "maximum (n.",
+      "adj.)",
+      "maximization (n.)",
+      "minimize (v.)",
+      "optimize (v.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 3
+  },
+  {
+    "id": 31,
+    "word": "charitable",
+    "pos": "adj.",
+    "meaning": "慈善的な；寛大な",
+    "example": "Many wealthy individuals establish charitable foundations to support education and medical research.",
+    "translation": "多くの富裕層は、教育や医学研究を支援するために慈善財団を設立する。",
+    "etymology": "caritas（ラテン語「愛・慈しみ」）→ 見返りを求めない愛に基づく行為",
+    "derivatives": [
+      "charity (n.)",
+      "charitably (adv.)",
+      "charitable organization",
+      "philanthropic (adj.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 32,
+    "word": "imbalance",
+    "pos": "n.",
+    "meaning": "不均衡；アンバランス",
+    "example": "A severe imbalance between work and personal life can lead to burnout and mental health problems.",
+    "translation": "仕事と私生活の深刻な不均衡は、燃え尽き症候群やメンタルヘルスの問題につながり得る。",
+    "etymology": "im-「否定」+ balance「均衡」→ 釣り合いが取れていない状態",
+    "derivatives": [
+      "imbalanced (adj.)",
+      "balance (n.",
+      "v.)",
+      "trade imbalance",
+      "power imbalance"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 33,
+    "word": "intellectual",
+    "pos": "adj.",
+    "meaning": "知的な；理性的な",
+    "example": "Intellectual property laws protect the rights of creators and encourage innovation in many fields.",
+    "translation": "知的財産法は創作者の権利を守り、多くの分野での革新を促進する。",
+    "etymology": "intel-「間に」+ lect「選ぶ・読む」→ 情報を選び取る知的能力",
+    "derivatives": [
+      "intellect (n.)",
+      "intellectually (adv.)",
+      "intellectual property",
+      "intelligence (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 34,
+    "word": "problematic",
+    "pos": "adj.",
+    "meaning": "問題のある；疑わしい",
+    "example": "Some economists find it problematic that GDP growth does not account for environmental damage.",
+    "translation": "GDPの成長が環境破壊を考慮しないことを問題視する経済学者もいる。",
+    "etymology": "problema（ギリシャ語「投げ出されたもの」）→ 解決を要する課題を含む",
+    "derivatives": [
+      "problem (n.)",
+      "problematically (adv.)",
+      "unproblematic (adj.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 35,
+    "word": "immoral",
+    "pos": "adj.",
+    "meaning": "不道徳な；倫理に反する",
+    "example": "Many people consider it immoral to pay workers wages too low to cover basic living costs.",
+    "translation": "生活費を賄えないほど低い賃金を労働者に支払うことを、不道徳と考える人は多い。",
+    "etymology": "im-「否定」+ moral「道徳的な」→ 道徳に反する",
+    "derivatives": [
+      "immorality (n.)",
+      "immorally (adv.)",
+      "moral (adj.)",
+      "ethics (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 36,
+    "word": "expenditure",
+    "pos": "n.",
+    "meaning": "支出；経費；消費",
+    "example": "Government expenditure on healthcare has risen sharply in response to the aging population.",
+    "translation": "高齢化への対応として、政府の医療費支出は急増している。",
+    "etymology": "ex-「外へ」+ pendere「支払う」→ 外に量り出して使うお金",
+    "derivatives": [
+      "expend (v.)",
+      "expendable (adj.)",
+      "public expenditure",
+      "capital expenditure"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 37,
+    "word": "heterosexual",
+    "pos": "adj.",
+    "meaning": "異性愛の",
+    "example": "Legal protections for both heterosexual and same-sex couples have expanded in many countries.",
+    "translation": "異性愛者と同性愛者の両方のカップルに対する法的保護が多くの国で拡大している。",
+    "etymology": "hetero-「異なる」+ sexual「性的な」→ 異なる性別に惹かれる",
+    "derivatives": [
+      "homosexual (adj.)",
+      "bisexual (adj.)",
+      "sexuality (n.)",
+      "LGBTQ+"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 38,
+    "word": "redistribute",
+    "pos": "v.",
+    "meaning": "再分配する",
+    "example": "Progressive tax systems aim to redistribute wealth from higher earners to those with lower incomes.",
+    "translation": "累進税制は、高所得者から低所得者への富の再分配を目的としている。",
+    "etymology": "re-「再び」+ distribute「分配する」→ 一度集めた富を改めて配り直す",
+    "derivatives": [
+      "redistribution (n.)",
+      "redistributive (adj.)",
+      "distribute (v.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 39,
+    "word": "meritocracy",
+    "pos": "n.",
+    "meaning": "能力主義（社会）",
+    "example": "Critics argue that meritocracy often ignores the structural advantages enjoyed by the wealthy.",
+    "translation": "批評家は、能力主義がしばしば富裕層の構造的優位性を無視していると主張する。",
+    "etymology": "merit「価値・功績」+ -cracy「支配・体制」→ 能力・業績によって支配される体制",
+    "derivatives": [
+      "meritocratic (adj.)",
+      "merit (n.)",
+      "meritocrat (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 40,
+    "word": "philanthropy",
+    "pos": "n.",
+    "meaning": "慈善活動；博愛主義",
+    "example": "Corporate philanthropy has grown as companies seek to demonstrate their commitment to social responsibility.",
+    "translation": "企業が社会的責任へのコミットメントを示そうとする中、企業の慈善活動は拡大している。",
+    "etymology": "philo-「愛する」+ anthrop-「人間」→ 人類全体を愛する精神に基づく活動",
+    "derivatives": [
+      "philanthropist (n.)",
+      "philanthropic (adj.)",
+      "charitable (adj.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 4
+  },
+  {
+    "id": 41,
+    "word": "austerity",
+    "pos": "n.",
+    "meaning": "緊縮財政；質素",
+    "example": "Years of austerity measures failed to restore economic growth and worsened public service quality.",
+    "translation": "長年の緊縮財政措置は経済成長を回復させることができず、公共サービスの質を悪化させた。",
+    "etymology": "auster（ギリシャ語「乾いた・厳しい」）→ 余分を削ぎ落とした厳しい状態",
+    "derivatives": [
+      "austerity measures",
+      "austere (adj.)",
+      "austerely (adv.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 5
+  },
+  {
+    "id": 42,
+    "word": "fiscal",
+    "pos": "adj.",
+    "meaning": "財政の；国家財政に関する",
+    "example": "The government introduced a new fiscal policy aimed at reducing the national debt within five years.",
+    "translation": "政府は、5年以内に国債を削減することを目的とした新たな財政政策を導入した。",
+    "etymology": "fiscus（ラテン語「籠・国庫」）→ 国家の収入・支出に関わる",
+    "derivatives": [
+      "fiscal policy",
+      "fiscal deficit",
+      "fiscal year",
+      "finance (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 5
+  },
+  {
+    "id": 43,
+    "word": "coefficient",
+    "pos": "n.",
+    "meaning": "係数；相関指数",
+    "example": "The Gini coefficient is widely used to measure the degree of income inequality within a society.",
+    "translation": "ジニ係数は、社会内の所得格差の程度を測るために広く使用されている。",
+    "etymology": "co-「共に」+ efficient「効率的な」→ ある量の大きさを示す数値的な係数",
+    "derivatives": [
+      "Gini coefficient",
+      "correlation coefficient",
+      "variable (n.)",
+      "factor (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 5
+  },
+  {
+    "id": 44,
+    "word": "exploitation",
+    "pos": "n.",
+    "meaning": "搾取；開発利用",
+    "example": "The exploitation of migrant workers in low-wage industries remains a widespread and largely hidden problem.",
+    "translation": "低賃金産業における移住労働者の搾取は、依然として広範かつほとんど見えない問題である。",
+    "etymology": "ex-「外へ」+ ploit「折り畳む・活用する」→ 他者を利益のために使い尽くす行為",
+    "derivatives": [
+      "exploit (v.",
+      "n.)",
+      "exploitative (adj.)",
+      "exploited (adj.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 5
+  },
+  {
+    "id": 45,
+    "word": "incentive",
+    "pos": "n.",
+    "meaning": "誘因；インセンティブ；動機",
+    "example": "Tax incentives are commonly used by governments to encourage businesses to invest in green technology.",
+    "translation": "税制上のインセンティブは、政府が企業のグリーン技術投資を促すために広く使用されている。",
+    "etymology": "in-「中に」+ cent-「鼓舞する」→ 行動を促すために内側から湧き立たせるもの",
+    "derivatives": [
+      "motivate (v.)",
+      "motivation (n.)",
+      "disincentive (n.)",
+      "reward (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 5
+  },
+  {
+    "id": 46,
+    "word": "fluctuation",
+    "pos": "n.",
+    "meaning": "変動；浮き沈み",
+    "example": "Fluctuations in global oil prices can have a severe impact on the economies of oil-dependent nations.",
+    "translation": "世界の原油価格の変動は、石油依存国の経済に深刻な影響を与えることがある。",
+    "etymology": "fluct-「波打つ」→ 水面が波打つように上下に変動する状態",
+    "derivatives": [
+      "fluctuate (v.)",
+      "fluctuating (adj.)",
+      "volatility (n.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 5
+  },
+  {
+    "id": 47,
+    "word": "exploit",
+    "pos": "v.",
+    "meaning": "搾取する；活用する",
+    "example": "Some corporations exploit legal loopholes to avoid paying a fair share of taxes in host countries.",
+    "translation": "一部の企業は法律の抜け穴を利用して、受入国での公正な納税を逃れている。",
+    "etymology": "ex-「外へ」+ ploit「活用する」→ 資源や人を最大限に使い、搾り取る",
+    "derivatives": [
+      "exploitation (n.)",
+      "exploitative (adj.)",
+      "exploited (adj.)"
+    ],
+    "topic": "Equality Abyss",
+    "topicJp": "格差・社会正義",
+    "day": 5
+  },
+  {
+    "id": 48,
+    "word": "voter",
+    "pos": "n.",
+    "meaning": "有権者；投票者",
+    "example": "Voter turnout in the election reached its lowest level in over thirty years, worrying political analysts.",
+    "translation": "選挙の投票率は30年以上で最低水準に落ち込み、政治アナリストを不安にさせた。",
+    "etymology": "vote（ラテン語 votum「誓願・願い」）→ 意思を公式に表明する人",
+    "derivatives": [
+      "vote (v.",
+      "n.)",
+      "voting (n.)",
+      "turnout (n.)",
+      "electoral (adj.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 5
+  },
+  {
+    "id": 49,
+    "word": "secrecy",
+    "pos": "n.",
+    "meaning": "秘密；機密性",
+    "example": "Government secrecy surrounding the decision was widely criticized by opposition politicians and journalists.",
+    "translation": "その決定をめぐる政府の秘密主義は、野党政治家やジャーナリストから広く批判された。",
+    "etymology": "secret（ラテン語 secretus「分けられた」）→ 他者から切り離して隠された状態",
+    "derivatives": [
+      "secret (n.",
+      "adj.)",
+      "secretive (adj.)",
+      "secretly (adv.)",
+      "confidentiality (n.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 5
+  },
+  {
+    "id": 50,
+    "word": "participation",
+    "pos": "n.",
+    "meaning": "参加；参画",
+    "example": "Civic participation, including voting and volunteering, is vital for a healthy democracy.",
+    "translation": "投票やボランティアを含む市民参加は、健全な民主主義に欠かせない。",
+    "etymology": "part「部分」+ -cipation「取る」→ 全体の一部を担って加わること",
+    "derivatives": [
+      "participate (v.)",
+      "participant (n.)",
+      "participatory (adj.)",
+      "civic participation"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 5
+  },
+  {
+    "id": 51,
+    "word": "reformer",
+    "pos": "n.",
+    "meaning": "改革者；改革派",
+    "example": "Political reformers often face fierce resistance from established interests that benefit from the current system.",
+    "translation": "政治改革者は、現行制度から利益を得る既得権益者からの激しい抵抗に直面することが多い。",
+    "etymology": "re-「再び」+ form「形作る」→ 現状を作り直そうとする人",
+    "derivatives": [
+      "reform (v.",
+      "n.)",
+      "reformed (adj.)",
+      "reformation (n.)",
+      "radical reformer"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 52,
+    "word": "restriction",
+    "pos": "n.",
+    "meaning": "制限；規制",
+    "example": "The government placed strict restrictions on the import of foreign goods to protect domestic industries.",
+    "translation": "政府は国内産業を守るため、外国製品の輸入に厳しい規制を課した。",
+    "etymology": "re-「後ろへ」+ strict「縛る」→ 後ろに引き縛って動きを制限する",
+    "derivatives": [
+      "restrict (v.)",
+      "restricted (adj.)",
+      "restrictive (adj.)",
+      "unrestricted (adj.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 53,
+    "word": "abolition",
+    "pos": "n.",
+    "meaning": "廃止；撤廃",
+    "example": "The abolition of the death penalty has been debated extensively in many democratic countries.",
+    "translation": "死刑廃止は、多くの民主主義国家で広く議論されてきた。",
+    "etymology": "ab-「離れて」+ ol-「育てる」→ 育ってきたものを切り離して消す",
+    "derivatives": [
+      "abolish (v.)",
+      "abolitionist (n.)",
+      "abolishment (n.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 54,
+    "word": "constitutional",
+    "pos": "adj.",
+    "meaning": "憲法の；合憲の",
+    "example": "The court ruled that the new law was unconstitutional because it violated freedom of expression.",
+    "translation": "裁判所は、新法が表現の自由を侵害しているとして違憲判決を下した。",
+    "etymology": "constitute（ラテン語「立て置く」）→ 国家の基盤として立て置かれた規範に関わる",
+    "derivatives": [
+      "constitution (n.)",
+      "constitutionally (adv.)",
+      "unconstitutional (adj.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 55,
+    "word": "stability",
+    "pos": "n.",
+    "meaning": "安定；安定性",
+    "example": "Political stability is considered a key factor in attracting foreign direct investment to a country.",
+    "translation": "政治的安定は、外国直接投資を誘致する上での重要な要素とみなされている。",
+    "etymology": "sta-「立つ」→ しっかりと立った状態・揺るがない性質",
+    "derivatives": [
+      "stable (adj.)",
+      "stabilize (v.)",
+      "instability (n.)",
+      "political stability"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 56,
+    "word": "privatize",
+    "pos": "v.",
+    "meaning": "民営化する",
+    "example": "Several governments privatized state-owned railways in hopes of improving efficiency and reducing costs.",
+    "translation": "複数の政府が、効率改善と費用削減を期待して国有鉄道を民営化した。",
+    "etymology": "private「個人の・民間の」+ -ize「〜にする」→ 国有を民間に移す",
+    "derivatives": [
+      "privatization (n.)",
+      "nationalize (v.)",
+      "public sector",
+      "private sector"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 57,
+    "word": "intervention",
+    "pos": "n.",
+    "meaning": "介入；干渉",
+    "example": "Government intervention in the housing market was intended to make homes more affordable for young buyers.",
+    "translation": "住宅市場への政府の介入は、若い購入者にとって住宅をより手頃にすることを意図していた。",
+    "etymology": "inter-「間に」+ ven-「来る」→ 間に入り込む行為",
+    "derivatives": [
+      "intervene (v.)",
+      "interventionist (adj.)",
+      "non-intervention (n.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 58,
+    "word": "legalize",
+    "pos": "v.",
+    "meaning": "合法化する；法的に認める",
+    "example": "Several states in the US have voted to legalize the recreational use of cannabis in recent years.",
+    "translation": "米国の複数の州が近年、娯楽目的での大麻使用の合法化に賛成票を投じた。",
+    "etymology": "legal「法律の」+ -ize「〜にする」→ 法律上認められた状態にする",
+    "derivatives": [
+      "legalization (n.)",
+      "legal (adj.)",
+      "illegal (adj.)",
+      "legislation (n.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 59,
+    "word": "innocence",
+    "pos": "n.",
+    "meaning": "無実；無罪；無邪気さ",
+    "example": "The principle of innocence until proven guilty is a cornerstone of modern criminal justice systems.",
+    "translation": "有罪が証明されるまでは無罪とする原則は、近代刑事司法制度の礎である。",
+    "etymology": "in-「否定」+ nocent「害を与える」→ 害を与えていない→ 罪のない状態",
+    "derivatives": [
+      "innocent (adj.)",
+      "innocently (adv.)",
+      "guilt (n.)",
+      "presume innocence"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 60,
+    "word": "transparency",
+    "pos": "n.",
+    "meaning": "透明性；公開性",
+    "example": "Transparency in government decision-making helps build public trust and reduces the risk of corruption.",
+    "translation": "政府の意思決定における透明性は、国民の信頼を構築し汚職リスクを低減する。",
+    "etymology": "trans-「通して」+ parent「現れる」→ 向こう側まで見通せる状態",
+    "derivatives": [
+      "transparent (adj.)",
+      "transparently (adv.)",
+      "opacity (n.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 6
+  },
+  {
+    "id": 61,
+    "word": "weaken",
+    "pos": "v.",
+    "meaning": "弱める；弱体化させる",
+    "example": "Repeated scandals weakened public confidence in the government and led to calls for major reforms.",
+    "translation": "相次ぐスキャンダルは政府への国民の信頼を弱め、大規模な改革を求める声につながった。",
+    "etymology": "weak（古英語 wac「弱い」）+ -en「〜にする」→ 弱い状態にする",
+    "derivatives": [
+      "weakness (n.)",
+      "weak (adj.)",
+      "weakening (n.)",
+      "undermine (v.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 62,
+    "word": "reconsider",
+    "pos": "v.",
+    "meaning": "再考する；考え直す",
+    "example": "The minister was urged to reconsider the policy after researchers published contradictory evidence.",
+    "translation": "研究者が相反するエビデンスを発表した後、大臣はその政策を再考するよう求められた。",
+    "etymology": "re-「再び」+ consider「熟考する」→ もう一度じっくり考え直す",
+    "derivatives": [
+      "reconsideration (n.)",
+      "consider (v.)",
+      "rethink (v.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 63,
+    "word": "quota",
+    "pos": "n.",
+    "meaning": "割当量；クォータ",
+    "example": "The government introduced a gender quota to increase the number of women in senior political positions.",
+    "translation": "政府は、上位政治職への女性の登用を増やすためにジェンダークォータを導入した。",
+    "etymology": "quot（ラテン語「いくつ」）→ 割り当てられた数・量の上限",
+    "derivatives": [
+      "import quota",
+      "gender quota",
+      "quota system",
+      "cap (n.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 64,
+    "word": "censorship",
+    "pos": "n.",
+    "meaning": "検閲；情報規制",
+    "example": "Widespread censorship of the internet restricts citizens' access to independent news and information.",
+    "translation": "広範なインターネット検閲は、市民が独立したニュースや情報にアクセスするのを制限する。",
+    "etymology": "censor（ラテン語「評価する人・監査官」）→ 内容を審査し公開を制限する行為",
+    "derivatives": [
+      "censor (v.",
+      "n.)",
+      "censored (adj.)",
+      "self-censorship (n.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 65,
+    "word": "referendum",
+    "pos": "n.",
+    "meaning": "国民投票；住民投票",
+    "example": "The decision to leave the EU was made following a national referendum in which voters were narrowly divided.",
+    "translation": "EU離脱の決定は、有権者が僅差で分かれた国民投票の結果に基づいて下された。",
+    "etymology": "refer「委ねる」+ -endum「〜されるべきもの」→ 国民に委ねて決定される投票",
+    "derivatives": [
+      "vote (n.)",
+      "plebiscite (n.)",
+      "ballot (n.)",
+      "direct democracy"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 66,
+    "word": "sovereignty",
+    "pos": "n.",
+    "meaning": "主権；統治権",
+    "example": "Many small nations struggle to maintain economic sovereignty in the face of globalization pressures.",
+    "translation": "多くの小国は、グローバル化の圧力に直面しながら経済的主権を維持しようと苦闘している。",
+    "etymology": "sovereign（古仏語「上に立つもの」）→ 国家の最高権力・自律的支配権",
+    "derivatives": [
+      "sovereign (n.",
+      "adj.)",
+      "sovereign state",
+      "sovereignty over"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 67,
+    "word": "sanction",
+    "pos": "n.",
+    "meaning": "制裁；認可",
+    "example": "International sanctions were imposed on the country following its violation of the peace agreement.",
+    "translation": "平和協定違反を受け、その国に対して国際制裁が科された。",
+    "etymology": "sanctio（ラテン語「神聖にする行為」）→ 公式に認めること、また違反への制裁",
+    "derivatives": [
+      "sanctions (pl.)",
+      "impose sanctions",
+      "trade sanction",
+      "ratify (v.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 68,
+    "word": "ratify",
+    "pos": "v.",
+    "meaning": "批准する；正式に承認する",
+    "example": "The climate agreement required all member nations to ratify it before it could come into force.",
+    "translation": "その気候協定は、発効前にすべての加盟国が批准する必要があった。",
+    "etymology": "ratus（ラテン語「確定した」）+ -fy「〜にする」→ 公式に確定させる",
+    "derivatives": [
+      "ratification (n.)",
+      "ratified (adj.)",
+      "treaty (n.)",
+      "endorse (v.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 69,
+    "word": "initiative",
+    "pos": "n.",
+    "meaning": "主導権；政策的取り組み；自発性",
+    "example": "The government launched a new initiative to provide retraining programs for workers displaced by automation.",
+    "translation": "政府は、自動化によって職を失った労働者への再訓練プログラムを提供する新たな取り組みを開始した。",
+    "etymology": "init-「始める」→ 自ら最初の一歩を踏み出す行為・政策",
+    "derivatives": [
+      "initiate (v.)",
+      "initiative-taking",
+      "proactive (adj.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 7
+  },
+  {
+    "id": 70,
+    "word": "convention",
+    "pos": "n.",
+    "meaning": "慣習；協定；条約",
+    "example": "International conventions on refugee rights oblige signatory states to offer protection to those fleeing persecution.",
+    "translation": "難民の権利に関する国際条約は、署名国に迫害から逃れる人々への保護を義務付けている。",
+    "etymology": "con-「共に」+ ven-「来る」→ 皆が集まって決めた取り決め・慣わし",
+    "derivatives": [
+      "conventional (adj.)",
+      "unconventional (adj.)",
+      "convene (v.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 8
+  },
+  {
+    "id": 71,
+    "word": "coordination",
+    "pos": "n.",
+    "meaning": "調整；連携；協調",
+    "example": "Effective coordination between national governments is essential for addressing cross-border environmental problems.",
+    "translation": "国境をまたぐ環境問題への対処には、各国政府間の効果的な連携が不可欠である。",
+    "etymology": "co-「共に」+ ordinare「順序立てる」→ 複数のものを共に整然と動かす",
+    "derivatives": [
+      "coordinate (v.)",
+      "coordinator (n.)",
+      "coordinated (adj.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 8
+  },
+  {
+    "id": 72,
+    "word": "integral",
+    "pos": "adj.",
+    "meaning": "不可欠な；全体の一部をなす",
+    "example": "Civic education is an integral part of building a functioning democracy in any society.",
+    "translation": "市民教育は、いかなる社会においても機能する民主主義を構築するための不可欠な部分である。",
+    "etymology": "integ-「手を触れていない・完全な」→ 全体から切り離せない",
+    "derivatives": [
+      "integrate (v.)",
+      "integration (n.)",
+      "integrity (n.)"
+    ],
+    "topic": "Politics Reef",
+    "topicJp": "政治・法制度",
+    "day": 8
+  },
+  {
+    "id": 73,
+    "word": "gambling",
+    "pos": "n.",
+    "meaning": "賭け事；ギャンブル",
+    "example": "The legalization of gambling has raised serious concerns about addiction and social inequality.",
+    "translation": "ギャンブルの合法化は、依存症や社会的不平等に関する深刻な懸念を引き起こしている。",
+    "etymology": "gamble（古英語「遊ぶ」）→ 金銭を賭けて偶然の結果を求める行為",
+    "derivatives": [
+      "gamble (v.",
+      "n.)",
+      "gambler (n.)",
+      "casino (n.)",
+      "betting (n.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 8
+  },
+  {
+    "id": 74,
+    "word": "ownership",
+    "pos": "n.",
+    "meaning": "所有権；所有",
+    "example": "Home ownership rates have declined among younger generations in many high-cost urban areas.",
+    "translation": "多くの高コスト都市部では、若い世代の持ち家率が低下している。",
+    "etymology": "own（古英語 agan「持つ」）→ 物を自分のものとして持つ権利・状態",
+    "derivatives": [
+      "own (v.",
+      "adj.)",
+      "owner (n.)",
+      "homeownership",
+      "co-ownership"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 8
+  },
+  {
+    "id": 75,
+    "word": "minimalism",
+    "pos": "n.",
+    "meaning": "ミニマリズム；簡素主義",
+    "example": "Minimalism encourages people to focus on experiences rather than material possessions.",
+    "translation": "ミニマリズムは、物質的な所有よりも体験を重視するよう人々に促す。",
+    "etymology": "minim-「最小の」+ -ism「主義」→ 所有・装飾を最小限に抑える生き方",
+    "derivatives": [
+      "minimalist (n.",
+      "adj.)",
+      "minimal (adj.)",
+      "minimize (v.)",
+      "declutter (v.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 8
+  },
+  {
+    "id": 76,
+    "word": "cyclist",
+    "pos": "n.",
+    "meaning": "自転車乗り；サイクリスト",
+    "example": "Women cyclists in the 19th century were pioneers in challenging restrictive social norms about dress.",
+    "translation": "19世紀の女性サイクリストは、服装に関する制限的な社会規範に異議を唱える先駆者だった。",
+    "etymology": "cycl-「輪・円」→ 自転車（輪）に乗る人",
+    "derivatives": [
+      "cycle (v.",
+      "n.)",
+      "cycling (n.)",
+      "bicycle (n.)",
+      "commuter cyclist"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 8
+  },
+  {
+    "id": 77,
+    "word": "excessive",
+    "pos": "adj.",
+    "meaning": "過度な；行き過ぎた",
+    "example": "Excessive consumption of fast food has been linked to rising rates of obesity in many countries.",
+    "translation": "ファストフードの過度な摂取は、多くの国での肥満率上昇と関連付けられている。",
+    "etymology": "ex-「外へ」+ cedere「行く」→ 適切な範囲を超えて出て行く状態",
+    "derivatives": [
+      "excess (n.)",
+      "excessively (adv.)",
+      "exceed (v.)",
+      "moderate (adj.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 8
+  },
+  {
+    "id": 78,
+    "word": "retailer",
+    "pos": "n.",
+    "meaning": "小売業者；小売店",
+    "example": "Online retailers have disrupted traditional shopping patterns and challenged physical store businesses.",
+    "translation": "オンライン小売業者は従来の買い物パターンを破壊し、実店舗ビジネスに打撃を与えている。",
+    "etymology": "retail（古仏語「切り売りする」）→ 商品を消費者に直接小分けして販売する業者",
+    "derivatives": [
+      "retail (n.",
+      "v.)",
+      "retail price",
+      "wholesaler (n.)",
+      "e-commerce"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 8
+  },
+  {
+    "id": 79,
+    "word": "polyester",
+    "pos": "n.",
+    "meaning": "ポリエステル（合成繊維）",
+    "example": "The fashion industry's heavy reliance on polyester contributes significantly to microplastic pollution.",
+    "translation": "ファッション産業のポリエステルへの過度な依存は、マイクロプラスチック汚染に大きく寄与している。",
+    "etymology": "poly-「多く」+ ester「エステル化合物」→ 多数のエステル結合を持つ合成繊維",
+    "derivatives": [
+      "synthetic fiber",
+      "textile (n.)",
+      "fabric (n.)",
+      "microplastic (n.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 9
+  },
+  {
+    "id": 80,
+    "word": "captivity",
+    "pos": "n.",
+    "meaning": "捕われた状態；監禁；飼育",
+    "example": "Animals kept in captivity often develop stress-related behaviors not observed in the wild.",
+    "translation": "飼育下に置かれた動物はしばしば、野生では見られないストレス関連行動を示す。",
+    "etymology": "capt-「つかむ」→ つかまえられて自由を奪われた状態",
+    "derivatives": [
+      "captive (n.",
+      "adj.)",
+      "capture (v.)",
+      "captivate (v.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 9
+  },
+  {
+    "id": 81,
+    "word": "optimism",
+    "pos": "n.",
+    "meaning": "楽観主義；希望的観測",
+    "example": "Economic optimism tends to rise when unemployment falls and consumer confidence improves.",
+    "translation": "失業率が低下し消費者信頼感が改善されると、経済的楽観論が高まる傾向がある。",
+    "etymology": "optim-「最善の」→ 物事の最善の結果を期待する心的態度",
+    "derivatives": [
+      "optimist (n.)",
+      "optimistic (adj.)",
+      "pessimism (n.)",
+      "pessimist (n.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 9
+  },
+  {
+    "id": 82,
+    "word": "consumerism",
+    "pos": "n.",
+    "meaning": "消費主義",
+    "example": "Consumerism encourages people to define their identity through the brands and products they purchase.",
+    "translation": "消費主義は、人々が購入するブランドや製品によって自己を定義するよう促す。",
+    "etymology": "consumer「消費者」+ -ism「主義」→ 消費を豊かさの指標とする思想",
+    "derivatives": [
+      "consumer (n.)",
+      "consume (v.)",
+      "consumption (n.)",
+      "materialism (n.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 9
+  },
+  {
+    "id": 83,
+    "word": "materialism",
+    "pos": "n.",
+    "meaning": "物質主義；唯物論",
+    "example": "Critics of materialism argue that the endless pursuit of wealth fails to bring lasting happiness.",
+    "translation": "物質主義批判者は、富の果てなき追求は永続的な幸福をもたらさないと主張する。",
+    "etymology": "material「物質」+ -ism「主義」→ 物質的な豊かさを最上の価値とする思想",
+    "derivatives": [
+      "materialistic (adj.)",
+      "material (n.",
+      "adj.)",
+      "consumerism (n.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 9
+  },
+  {
+    "id": 84,
+    "word": "frugality",
+    "pos": "n.",
+    "meaning": "質素；節約；倹約",
+    "example": "The economic crisis forced many families to practice greater frugality in their daily spending habits.",
+    "translation": "経済危機により多くの家庭が日常の支出においてより高い倹約を実践せざるを得なくなった。",
+    "etymology": "frugal（ラテン語 frugalis「有用な・倹約な」）→ 無駄を省いた質素な生活態度",
+    "derivatives": [
+      "frugal (adj.)",
+      "frugally (adv.)",
+      "thrift (n.)",
+      "economical (adj.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 9
+  },
+  {
+    "id": 85,
+    "word": "disposable",
+    "pos": "adj.",
+    "meaning": "使い捨ての；処分可能な",
+    "example": "The rise of disposable packaging has contributed to a global crisis of plastic waste and pollution.",
+    "translation": "使い捨て包装の台頭は、プラスチック廃棄物と汚染の世界的危機に寄与している。",
+    "etymology": "dis-「離れて」+ posable「置ける」→ 使った後に捨てて構わない",
+    "derivatives": [
+      "dispose (v.)",
+      "disposal (n.)",
+      "disposably (adv.)",
+      "non-disposable (adj.)"
+    ],
+    "topic": "Consumer Cove",
+    "topicJp": "消費・価値観",
+    "day": 9
+  },
+  {
+    "id": 86,
+    "word": "recognition",
+    "pos": "n.",
+    "meaning": "認識；承認；認証",
+    "example": "Facial recognition technology raises serious concerns about privacy and civil liberties in public spaces.",
+    "translation": "顔認識技術は、公共の場におけるプライバシーと市民的自由について深刻な懸念を引き起こしている。",
+    "etymology": "re-「再び」+ cognize「知る」→ 一度知ったものを再び知る・確認する",
+    "derivatives": [
+      "recognize (v.)",
+      "facial recognition",
+      "speech recognition",
+      "acknowledge (v.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 9
+  },
+  {
+    "id": 87,
+    "word": "identification",
+    "pos": "n.",
+    "meaning": "識別；身元確認；同一視",
+    "example": "Biometric identification systems are increasingly used at airports to speed up passport control.",
+    "translation": "生体認証識別システムは、パスポート審査を迅速化するために空港でますます使用されている。",
+    "etymology": "ident-「同じ」+ -fication「〜にすること」→ 同一のものと確認・特定する行為",
+    "derivatives": [
+      "identify (v.)",
+      "identity (n.)",
+      "identifier (n.)",
+      "biometric identification"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 9
+  },
+  {
+    "id": 88,
+    "word": "facial",
+    "pos": "adj.",
+    "meaning": "顔の；顔面の",
+    "example": "Governments are investing heavily in facial recognition systems for law enforcement purposes.",
+    "translation": "各国政府は法執行目的の顔認識システムに多額の投資を行っている。",
+    "etymology": "face（ラテン語 facies「形・顔」）→ 顔に関係する",
+    "derivatives": [
+      "face (n.)",
+      "facial recognition",
+      "facial expression",
+      "feature (n.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 89,
+    "word": "disinformation",
+    "pos": "n.",
+    "meaning": "偽情報；意図的な虚偽情報",
+    "example": "The rapid spread of disinformation on social media platforms poses a serious threat to democracy.",
+    "translation": "ソーシャルメディアプラットフォームでの偽情報の急速な拡散は、民主主義に深刻な脅威をもたらしている。",
+    "etymology": "dis-「否定・逆」+ information「情報」→ 意図的に誤った情報を広める行為",
+    "derivatives": [
+      "misinformation (n.)",
+      "propaganda (n.)",
+      "falsehood (n.)",
+      "fake news"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 90,
+    "word": "driverless",
+    "pos": "adj.",
+    "meaning": "自動運転の；無人の",
+    "example": "Driverless cars promise to reduce road accidents caused by human error, but raise complex legal questions.",
+    "translation": "自動運転車は人為的ミスによる交通事故削減が期待されるが、複雑な法的問題を提起する。",
+    "etymology": "driver「運転者」+ -less「〜のない」→ 人間の運転者を必要としない",
+    "derivatives": [
+      "self-driving (adj.)",
+      "autonomous vehicle",
+      "automation (n.)",
+      "AI (n.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 91,
+    "word": "fingerprinting",
+    "pos": "n.",
+    "meaning": "指紋採取；フィンガープリンティング",
+    "example": "DNA fingerprinting has revolutionized criminal investigations and overturned many wrongful convictions.",
+    "translation": "DNA鑑定は刑事捜査に革命をもたらし、多くの冤罪を覆した。",
+    "etymology": "finger「指」+ print「印」+ -ing → 指の紋様を採取・記録する技術",
+    "derivatives": [
+      "fingerprint (n.",
+      "v.)",
+      "biometric (adj.)",
+      "identification (n.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 92,
+    "word": "automation",
+    "pos": "n.",
+    "meaning": "自動化；オートメーション",
+    "example": "The automation of manufacturing processes has eliminated millions of jobs in industrialized countries.",
+    "translation": "製造工程の自動化は、先進工業国で何百万もの雇用を消滅させた。",
+    "etymology": "auto-「自己」+ -mation「動き」→ 人の手を借りず自動的に動く仕組み",
+    "derivatives": [
+      "automate (v.)",
+      "automated (adj.)",
+      "automatic (adj.)",
+      "autonomous (adj.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 93,
+    "word": "automobile",
+    "pos": "n.",
+    "meaning": "自動車",
+    "example": "The automobile industry faces enormous pressure to shift from gasoline engines to electric vehicles.",
+    "translation": "自動車産業はガソリンエンジンから電気自動車への転換を求める巨大な圧力に直面している。",
+    "etymology": "auto-「自己」+ mobile「動く」→ 自力で動く乗り物",
+    "derivatives": [
+      "car (n.)",
+      "vehicle (n.)",
+      "automotive (adj.)",
+      "electric vehicle"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 94,
+    "word": "database",
+    "pos": "n.",
+    "meaning": "データベース",
+    "example": "Personal information stored in government databases must be protected against unauthorized access.",
+    "translation": "政府のデータベースに保存された個人情報は、不正アクセスから保護されなければならない。",
+    "etymology": "data「与えられたもの」+ base「基盤」→ データを体系的に格納した基盤システム",
+    "derivatives": [
+      "data (n.)",
+      "dataset (n.)",
+      "database management",
+      "cloud storage"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 95,
+    "word": "moderator",
+    "pos": "n.",
+    "meaning": "司会者；仲裁者；モデレーター",
+    "example": "An effective moderator ensures that all participants have an equal opportunity to voice their opinions.",
+    "translation": "優れた司会者は、全参加者が意見を述べる機会を平等に持てるよう取り計らう。",
+    "etymology": "moder-「適度な」→ 議論を適度に取り仕切り中立を保つ役割の人",
+    "derivatives": [
+      "moderate (v.",
+      "adj.)",
+      "moderation (n.)",
+      "facilitation (n.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 96,
+    "word": "falsehood",
+    "pos": "n.",
+    "meaning": "虚偽；嘘",
+    "example": "Spreading deliberate falsehoods about a public figure can result in legal action for defamation.",
+    "translation": "公人について意図的な虚偽を広めることは、名誉毀損訴訟につながる可能性がある。",
+    "etymology": "false（ラテン語 falsus「欺かれた」）+ -hood「状態」→ 事実でない内容・状態",
+    "derivatives": [
+      "false (adj.)",
+      "falsely (adv.)",
+      "disinformation (n.)",
+      "defamation (n.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 10
+  },
+  {
+    "id": 97,
+    "word": "surveillance",
+    "pos": "n.",
+    "meaning": "監視；見張り",
+    "example": "Mass surveillance by governments raises fundamental questions about the right to privacy.",
+    "translation": "政府による大規模監視は、プライバシーの権利に関する根本的な問題を提起する。",
+    "etymology": "sur-「上から」+ veillance「見ること」→ 上から見張る組織的な監視行為",
+    "derivatives": [
+      "surveil (v.)",
+      "surveillance camera",
+      "mass surveillance",
+      "monitor (v.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 11
+  },
+  {
+    "id": 98,
+    "word": "algorithm",
+    "pos": "n.",
+    "meaning": "アルゴリズム；計算手順",
+    "example": "Social media algorithms determine which content users see, often reinforcing existing beliefs.",
+    "translation": "ソーシャルメディアのアルゴリズムはユーザーが見るコンテンツを決定し、既存の信念を強化することが多い。",
+    "etymology": "al-Khwarizmi（9世紀アラブ数学者の名）→ 問題解決の手順を定めた規則の集合",
+    "derivatives": [
+      "algorithmic (adj.)",
+      "machine learning",
+      "AI",
+      "data processing"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 11
+  },
+  {
+    "id": 99,
+    "word": "misinformation",
+    "pos": "n.",
+    "meaning": "誤情報（意図せずに広まる）",
+    "example": "Health misinformation spread rapidly during the pandemic, undermining public trust in vaccines.",
+    "translation": "コロナ禍で健康に関する誤情報が急拡散し、ワクチンへの公衆の信頼を損なった。",
+    "etymology": "mis-「誤って」+ information「情報」→ 意図の有無に関わらず誤った情報",
+    "derivatives": [
+      "disinformation (n.)",
+      "false information",
+      "misinform (v.)",
+      "mislead (v.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 11
+  },
+  {
+    "id": 100,
+    "word": "autonomous",
+    "pos": "adj.",
+    "meaning": "自律的な；自治の",
+    "example": "Autonomous vehicles must be programmed to make ethical decisions in unavoidable accident scenarios.",
+    "translation": "自律走行車は、避けられない事故の場面で倫理的な判断を下せるようプログラムされなければならない。",
+    "etymology": "auto-「自己」+ nomos「法・規則」→ 自らの規則で動く独立した状態",
+    "derivatives": [
+      "autonomy (n.)",
+      "autonomously (adv.)",
+      "self-governing (adj.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 11
+  },
+  {
+    "id": 101,
+    "word": "encrypt",
+    "pos": "v.",
+    "meaning": "暗号化する",
+    "example": "Governments are pressing technology firms to stop offering fully encrypted messaging services.",
+    "translation": "政府は、完全に暗号化されたメッセージングサービスの提供を停止するよう技術企業に圧力をかけている。",
+    "etymology": "en-「中に」+ crypt「隠れた場所」→ データを解読不能な形式に変換する",
+    "derivatives": [
+      "encryption (n.)",
+      "encrypted (adj.)",
+      "decrypt (v.)",
+      "cybersecurity (n.)"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 11
+  },
+  {
+    "id": 102,
+    "word": "biometric",
+    "pos": "adj.",
+    "meaning": "生体認証の；生体計測の",
+    "example": "Biometric data, such as fingerprints and iris scans, are increasingly used for identity verification.",
+    "translation": "指紋や虹彩スキャンなどの生体認証データが、本人確認にますます活用されている。",
+    "etymology": "bio-「生命」+ metric「測定」→ 生体的特徴を計測して個人を識別する",
+    "derivatives": [
+      "biometrics (n.)",
+      "biometric data",
+      "fingerprint",
+      "facial recognition"
+    ],
+    "topic": "Digital Deep",
+    "topicJp": "テクノロジー・情報",
+    "day": 11
+  },
+  {
+    "id": 103,
+    "word": "sustainable",
+    "pos": "adj.",
+    "meaning": "持続可能な",
+    "example": "Transitioning to sustainable energy sources is essential for reducing carbon emissions globally.",
+    "translation": "持続可能なエネルギー源への移行は、世界的な炭素排出削減に不可欠である。",
+    "etymology": "sustain「支え続ける」+ -able「できる」→ 長期にわたって維持し続けられる",
+    "derivatives": [
+      "sustainability (n.)",
+      "sustainably (adv.)",
+      "unsustainable (adj.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 11
+  },
+  {
+    "id": 104,
+    "word": "geothermal",
+    "pos": "adj.",
+    "meaning": "地熱の",
+    "example": "Iceland relies heavily on geothermal energy to heat homes and generate electricity sustainably.",
+    "translation": "アイスランドは、住宅暖房と持続可能な発電のために地熱エネルギーに大きく依存している。",
+    "etymology": "geo-「地球」+ thermal「熱」→ 地球内部の熱に関わる",
+    "derivatives": [
+      "geothermal energy",
+      "geothermal power plant",
+      "renewable (adj.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 11
+  },
+  {
+    "id": 105,
+    "word": "renewable",
+    "pos": "adj.",
+    "meaning": "再生可能な；更新できる",
+    "example": "Investment in renewable energy has grown rapidly as the cost of solar panels continues to fall.",
+    "translation": "太陽光パネルのコストが下がり続ける中、再生可能エネルギーへの投資が急速に拡大している。",
+    "etymology": "re-「再び」+ new「新しい」+ -able「できる」→ 何度でも新たに利用できる",
+    "derivatives": [
+      "renewable energy",
+      "renewables (n.)",
+      "non-renewable",
+      "sustainable (adj.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 11
+  },
+  {
+    "id": 106,
+    "word": "reservoir",
+    "pos": "n.",
+    "meaning": "貯水池；貯留層",
+    "example": "The construction of large reservoirs for hydropower has displaced millions of people worldwide.",
+    "translation": "水力発電のための大規模貯水池建設は、世界中で何百万人もの住民を移住させてきた。",
+    "etymology": "re-「蓄えて」+ server「保存する」→ 水や資源を蓄えておく場所",
+    "derivatives": [
+      "dam (n.)",
+      "hydropower (n.)",
+      "water supply",
+      "aquifer (n.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 107,
+    "word": "emission",
+    "pos": "n.",
+    "meaning": "排出；排気",
+    "example": "Reducing carbon emissions is one of the most urgent challenges facing the international community.",
+    "translation": "炭素排出量の削減は、国際社会が直面する最も緊急の課題のひとつである。",
+    "etymology": "emit（ラテン語「外へ送る」）→ 気体などを外部に送り出すこと",
+    "derivatives": [
+      "emit (v.)",
+      "emissions (pl.)",
+      "carbon emission",
+      "greenhouse gas"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 108,
+    "word": "carbon",
+    "pos": "n.",
+    "meaning": "炭素；カーボン",
+    "example": "Companies are under increasing pressure to measure and reduce their carbon footprint.",
+    "translation": "企業は自社のカーボンフットプリントを測定・削減するよう高まる圧力にさらされている。",
+    "etymology": "carbo（ラテン語「炭」）→ あらゆる有機物の基本元素で燃焼でCO₂となる",
+    "derivatives": [
+      "carbon dioxide",
+      "carbon footprint",
+      "carbon neutral",
+      "low-carbon"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 109,
+    "word": "monsoon",
+    "pos": "n.",
+    "meaning": "モンスーン；季節風",
+    "example": "Irregular monsoon patterns caused by climate change are threatening food security across Asia.",
+    "translation": "気候変動による不規則なモンスーンパターンが、アジア全域の食糧安全保障を脅かしている。",
+    "etymology": "mausim（アラビア語「季節」）→ 季節ごとに風向きが変わる熱帯・亜熱帯の気候現象",
+    "derivatives": [
+      "monsoon season",
+      "rainfall (n.)",
+      "drought (n.)",
+      "precipitation (n.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 110,
+    "word": "hydropower",
+    "pos": "n.",
+    "meaning": "水力発電",
+    "example": "Hydropower currently supplies about 16 percent of the world's total electricity production.",
+    "translation": "水力発電は現在、世界の総発電量の約16パーセントを供給している。",
+    "etymology": "hydro-「水」+ power「力」→ 水の流れの力で得るエネルギー",
+    "derivatives": [
+      "hydro (pref.)",
+      "dam (n.)",
+      "reservoir (n.)",
+      "renewable energy"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 111,
+    "word": "drought",
+    "pos": "n.",
+    "meaning": "干ばつ；旱魃",
+    "example": "Prolonged droughts are causing crop failures and forcing millions of farmers to abandon their land.",
+    "translation": "長引く干ばつが農作物の不作を引き起こし、何百万もの農家を土地から追い立てている。",
+    "etymology": "drūgath（古英語「乾いた状態」）→ 長期間にわたる極端な降雨不足",
+    "derivatives": [
+      "droughts (pl.)",
+      "water shortage",
+      "desertification (n.)",
+      "arid (adj.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 112,
+    "word": "biodiversity",
+    "pos": "n.",
+    "meaning": "生物多様性",
+    "example": "Tropical rainforests are home to the highest levels of biodiversity found anywhere on the planet.",
+    "translation": "熱帯雨林は、地球上で最高レベルの生物多様性を有する場所である。",
+    "etymology": "bio-「生命」+ diversity「多様性」→ 生物の種類の豊かさ・多様な生命の共存",
+    "derivatives": [
+      "species (n.)",
+      "ecosystem (n.)",
+      "extinction (n.)",
+      "conservation (n.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 113,
+    "word": "deforestation",
+    "pos": "n.",
+    "meaning": "森林破壊；森林伐採",
+    "example": "Deforestation in the Amazon basin is accelerating, destroying habitats and releasing stored carbon.",
+    "translation": "アマゾン盆地での森林破壊が加速し、生息地を破壊し蓄積された炭素を放出している。",
+    "etymology": "de-「除去」+ forest「森林」+ -ation → 森林を組織的に取り除いていく行為",
+    "derivatives": [
+      "deforest (v.)",
+      "reforestation (n.)",
+      "logging (n.)",
+      "habitat loss"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 114,
+    "word": "desertification",
+    "pos": "n.",
+    "meaning": "砂漠化",
+    "example": "Desertification threatens millions of people in sub-Saharan Africa who depend on agriculture for survival.",
+    "translation": "砂漠化は、生存を農業に依存するサハラ以南アフリカの何百万もの人々を脅かしている。",
+    "etymology": "desert「砂漠」+ -ification「〜化」→ 肥沃な土地が砂漠状態に変化していく過程",
+    "derivatives": [
+      "desert (n.)",
+      "drought (n.)",
+      "erosion (n.)",
+      "land degradation"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 12
+  },
+  {
+    "id": 115,
+    "word": "contamination",
+    "pos": "n.",
+    "meaning": "汚染；汚濁",
+    "example": "Industrial contamination of rivers and groundwater poses serious risks to public health.",
+    "translation": "河川と地下水の産業汚染は、公衆衛生に深刻なリスクをもたらしている。",
+    "etymology": "con-「完全に」+ tamin「触れる」→ 有害物が触れて全体を汚染する",
+    "derivatives": [
+      "contaminate (v.)",
+      "contaminated (adj.)",
+      "pollutant (n.)",
+      "toxin (n.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 13
+  },
+  {
+    "id": 116,
+    "word": "reliance",
+    "pos": "n.",
+    "meaning": "依存；信頼",
+    "example": "Many developing nations are trying to reduce their reliance on fossil fuels through renewable energy investment.",
+    "translation": "多くの途上国は、再生可能エネルギーへの投資を通じて化石燃料への依存を低減しようとしている。",
+    "etymology": "re-「再び」+ liance「縛る」→ 繰り返し頼ることで生まれる依存関係",
+    "derivatives": [
+      "rely (v.)",
+      "reliable (adj.)",
+      "reliability (n.)",
+      "self-reliance (n.)"
+    ],
+    "topic": "Eco Shore",
+    "topicJp": "環境・エネルギー",
+    "day": 13
+  },
+  {
+    "id": 117,
+    "word": "immigrant",
+    "pos": "n.",
+    "meaning": "移民；移住者",
+    "example": "First-generation immigrants often face significant cultural and linguistic challenges in their new country.",
+    "translation": "第一世代の移民はしばしば、新たな国での文化的・言語的困難に直面する。",
+    "etymology": "im-「中へ」+ migrant「移動する人」→ 別の国に移り住んでくる人",
+    "derivatives": [
+      "immigration (n.)",
+      "immigrate (v.)",
+      "emigrant (n.)",
+      "migrant (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 13
+  },
+  {
+    "id": 118,
+    "word": "globalization",
+    "pos": "n.",
+    "meaning": "グローバル化；国際化",
+    "example": "Economic globalization has created new opportunities for trade but has also increased inequality between nations.",
+    "translation": "経済のグローバル化は貿易の新たな機会を生み出したが、国家間の不平等も拡大させた。",
+    "etymology": "global「地球規模の」+ -ization「〜化」→ 経済・文化が地球規模でつながる過程",
+    "derivatives": [
+      "globalize (v.)",
+      "global (adj.)",
+      "globally (adv.)",
+      "deglobalization (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 13
+  },
+  {
+    "id": 119,
+    "word": "migration",
+    "pos": "n.",
+    "meaning": "移住；移動；移民",
+    "example": "Climate-related migration is expected to displace hundreds of millions of people by the end of this century.",
+    "translation": "気候に関連した移住により、今世紀末までに何億人もの人々が移動を余儀なくされると予測されている。",
+    "etymology": "migr-「移動する」→ 個人または集団が別の場所・国へ移動する行為",
+    "derivatives": [
+      "migrate (v.)",
+      "migrant (n.)",
+      "immigration (n.)",
+      "emigration (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 13
+  },
+  {
+    "id": 120,
+    "word": "urbanization",
+    "pos": "n.",
+    "meaning": "都市化",
+    "example": "Rapid urbanization in developing countries has strained housing, transport, and sanitation infrastructure.",
+    "translation": "途上国での急速な都市化は、住宅・交通・衛生インフラに大きな負担をかけている。",
+    "etymology": "urban「都市の」+ -ization「〜化」→ 農村部の人口が都市部へ集中していく過程",
+    "derivatives": [
+      "urban (adj.)",
+      "urbanize (v.)",
+      "rural (adj.)",
+      "suburbanization (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 13
+  },
+  {
+    "id": 121,
+    "word": "industrialization",
+    "pos": "n.",
+    "meaning": "工業化；産業化",
+    "example": "The industrialization of East Asia transformed the region into a global manufacturing powerhouse.",
+    "translation": "東アジアの工業化は、この地域を世界的な製造業の強国へと変貌させた。",
+    "etymology": "industry「産業」+ -alization「〜化」→ 農業社会から工業中心社会へ移行する過程",
+    "derivatives": [
+      "industrialize (v.)",
+      "industrial (adj.)",
+      "industry (n.)",
+      "deindustrialization (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 13
+  },
+  {
+    "id": 122,
+    "word": "migrant",
+    "pos": "n.",
+    "meaning": "移住者；出稼ぎ労働者",
+    "example": "Migrant workers often send a significant portion of their earnings back to their home countries.",
+    "translation": "移住労働者はしばしば、収入のかなりの部分を母国に送金する。",
+    "etymology": "migr-「移動する」→ より良い生活や雇用を求めて移動する人",
+    "derivatives": [
+      "migration (n.)",
+      "migrant worker",
+      "refugee (n.)",
+      "displaced person"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 13
+  },
+  {
+    "id": 123,
+    "word": "multinational",
+    "pos": "adj.",
+    "meaning": "多国籍の",
+    "example": "Multinational corporations often shift profits to low-tax countries to minimize their overall tax burden.",
+    "translation": "多国籍企業はしばしば、税負担全体を最小化するために低税率国に利益を移転させる。",
+    "etymology": "multi-「多く」+ national「国家の」→ 複数の国にまたがる",
+    "derivatives": [
+      "multinational corporation",
+      "transnational (adj.)",
+      "global (adj.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 13
+  },
+  {
+    "id": 124,
+    "word": "nationalism",
+    "pos": "n.",
+    "meaning": "ナショナリズム；国家主義",
+    "example": "Rising nationalism in several countries has led to stricter immigration controls and trade barriers.",
+    "translation": "複数の国でのナショナリズムの高まりは、より厳格な移民規制と貿易障壁をもたらしている。",
+    "etymology": "national「国家の」+ -ism「主義」→ 自国の利益・文化的独自性を優先する思想",
+    "derivatives": [
+      "nationalist (n.",
+      "adj.)",
+      "national (adj.)",
+      "patriotism (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 14
+  },
+  {
+    "id": 125,
+    "word": "refugee",
+    "pos": "n.",
+    "meaning": "難民；避難民",
+    "example": "International law obligates countries to provide protection to refugees fleeing persecution or conflict.",
+    "translation": "国際法は、迫害や紛争を逃れた難民への保護を各国に義務付けている。",
+    "etymology": "refuge「避難所」→ 迫害・紛争・災害を逃れて避難所を求める人",
+    "derivatives": [
+      "asylum (n.)",
+      "displaced person",
+      "refugee camp",
+      "asylum seeker"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 14
+  },
+  {
+    "id": 126,
+    "word": "assimilation",
+    "pos": "n.",
+    "meaning": "同化；吸収",
+    "example": "Critics argue that forced assimilation policies have historically destroyed indigenous languages and cultures.",
+    "translation": "強制同化政策が歴史的に先住民の言語と文化を破壊してきたと批評家は主張する。",
+    "etymology": "as-「〜へ」+ simil「同じ」→ 異質なものを同じ状態に取り込む",
+    "derivatives": [
+      "assimilate (v.)",
+      "assimilated (adj.)",
+      "integration (n.)",
+      "acculturation (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 14
+  },
+  {
+    "id": 127,
+    "word": "xenophobia",
+    "pos": "n.",
+    "meaning": "外国人嫌悪；排外主義",
+    "example": "Rising xenophobia in some countries has made it increasingly difficult for refugees to find safe haven.",
+    "translation": "一部の国でのゼノフォビアの高まりは、難民が安全な避難場所を見つけることをますます困難にしている。",
+    "etymology": "xeno-「異邦人」+ phobia「恐怖・嫌悪」→ 外国人・異文化への根拠のない恐怖や嫌悪",
+    "derivatives": [
+      "xenophobic (adj.)",
+      "racism (n.)",
+      "discrimination (n.)",
+      "intolerance (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 14
+  },
+  {
+    "id": 128,
+    "word": "diaspora",
+    "pos": "n.",
+    "meaning": "離散集団；ディアスポラ",
+    "example": "The Irish diaspora has maintained strong cultural and economic ties with Ireland across generations.",
+    "translation": "アイルランドのディアスポラは、世代を超えてアイルランドとの強い文化的・経済的絆を維持している。",
+    "etymology": "dia-「散らばって」+ spor「種をまく」→ 故郷を離れ世界中に散らばったコミュニティ",
+    "derivatives": [
+      "diaspora community",
+      "dispersed population",
+      "exile (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 14
+  },
+  {
+    "id": 129,
+    "word": "multiculturalism",
+    "pos": "n.",
+    "meaning": "多文化主義",
+    "example": "Multiculturalism promotes the idea that different ethnic groups can coexist while preserving their distinct identities.",
+    "translation": "多文化主義は、異なる民族集団が独自のアイデンティティを保ちながら共存できるという考えを推進する。",
+    "etymology": "multi-「多く」+ cultural「文化的な」+ -ism → 複数の文化が共存・共栄できるという思想",
+    "derivatives": [
+      "multicultural (adj.)",
+      "diversity (n.)",
+      "inclusion (n.)",
+      "assimilation (n.)"
+    ],
+    "topic": "Global Current",
+    "topicJp": "国際・移住",
+    "day": 14
+  },
+  {
+    "id": 130,
+    "word": "obesity",
+    "pos": "n.",
+    "meaning": "肥満",
+    "example": "Childhood obesity has become a major public health crisis in many wealthy countries.",
+    "translation": "小児肥満は多くの裕福な国で深刻な公衆衛生上の危機となっている。",
+    "etymology": "ob-「過度に」+ es「食べる」→ 過食によって引き起こされる過剰な体重の状態",
+    "derivatives": [
+      "obese (adj.)",
+      "obesity rate",
+      "overweight (adj.)",
+      "BMI"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 14
+  },
+  {
+    "id": 131,
+    "word": "fertility",
+    "pos": "n.",
+    "meaning": "出生率；繁殖力；肥沃さ",
+    "example": "Falling fertility rates in many developed countries are creating serious challenges for pension systems.",
+    "translation": "多くの先進国での出生率低下は、年金制度に深刻な課題を生じさせている。",
+    "etymology": "fertil-（ラテン語「実を結ぶ」）→ 子孫を産み育てる能力",
+    "derivatives": [
+      "fertile (adj.)",
+      "infertility (n.)",
+      "fertility rate",
+      "birth rate"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 14
+  },
+  {
+    "id": 132,
+    "word": "donor",
+    "pos": "n.",
+    "meaning": "寄付者；提供者；ドナー",
+    "example": "The hospital's expansion was made possible by a generous donation from an anonymous donor.",
+    "translation": "病院の拡張は、匿名の寄付者からの多額の寄付によって実現した。",
+    "etymology": "don-「与える」→ 金銭・臓器・血液などを無償で提供する人",
+    "derivatives": [
+      "donation (n.)",
+      "donate (v.)",
+      "organ donor",
+      "blood donor"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 14
+  },
+  {
+    "id": 133,
+    "word": "neuroscience",
+    "pos": "n.",
+    "meaning": "神経科学",
+    "example": "Advances in neuroscience have led to new treatments for depression and other mental health disorders.",
+    "translation": "神経科学の進歩は、うつ病やその他の精神疾患の新たな治療法につながっている。",
+    "etymology": "neuro-「神経」+ science「科学」→ 神経系の仕組みを研究する学問分野",
+    "derivatives": [
+      "neuroscientist (n.)",
+      "neurological (adj.)",
+      "brain science",
+      "cognitive science"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 134,
+    "word": "pandemic",
+    "pos": "n.",
+    "meaning": "パンデミック；世界的流行病",
+    "example": "The COVID-19 pandemic exposed deep inequalities in healthcare access between rich and poor nations.",
+    "translation": "新型コロナのパンデミックは、富裕国と貧困国の医療アクセスの深刻な格差を露わにした。",
+    "etymology": "pan-「すべて」+ demos「人々」→ 全世界の人々に広がる感染症の大流行",
+    "derivatives": [
+      "epidemic (n.)",
+      "endemic (adj.)",
+      "outbreak (n.)",
+      "infectious disease"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 135,
+    "word": "malaria",
+    "pos": "n.",
+    "meaning": "マラリア",
+    "example": "Malaria continues to kill hundreds of thousands of people annually, mostly in sub-Saharan Africa.",
+    "translation": "マラリアは今も毎年数十万人の命を奪っており、その大半はサハラ以南アフリカの人々である。",
+    "etymology": "mala aria（イタリア語「悪い空気」）→ かつて沼地の空気が原因と信じられた感染症",
+    "derivatives": [
+      "malarial (adj.)",
+      "mosquito-borne",
+      "tropical disease",
+      "vaccination (n.)"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 136,
+    "word": "demographics",
+    "pos": "n.",
+    "meaning": "人口統計（学）",
+    "example": "Shifting demographics, particularly an aging population, will reshape labor markets in coming decades.",
+    "translation": "特に高齢化を中心とした人口動態の変化は、今後数十年の労働市場を再形成するだろう。",
+    "etymology": "demos「人々」+ graph「記録・描く」→ 人口の構成・変動を記録・分析する",
+    "derivatives": [
+      "demographic (adj.)",
+      "population (n.)",
+      "birth rate",
+      "aging society"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 137,
+    "word": "vaccination",
+    "pos": "n.",
+    "meaning": "ワクチン接種",
+    "example": "Mass vaccination campaigns have successfully eliminated diseases such as smallpox and polio.",
+    "translation": "大規模なワクチン接種キャンペーンにより、天然痘やポリオなどの疾患が根絶されてきた。",
+    "etymology": "vacca（ラテン語「牛」）→ 牛痘を使ったジェンナーの接種に由来する感染予防法",
+    "derivatives": [
+      "vaccinate (v.)",
+      "vaccine (n.)",
+      "immunization (n.)",
+      "herd immunity"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 138,
+    "word": "euthanasia",
+    "pos": "n.",
+    "meaning": "安楽死",
+    "example": "The debate over legalizing euthanasia raises profound ethical questions about individual autonomy and dignity.",
+    "translation": "安楽死の合法化をめぐる議論は、個人の自律性と尊厳に関する深遠な倫理的問題を提起する。",
+    "etymology": "eu-「良い」+ thanatos「死」→ 苦痛を和らげるための「良い死」",
+    "derivatives": [
+      "euthanize (v.)",
+      "physician-assisted death",
+      "end-of-life care",
+      "palliative (adj.)"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 139,
+    "word": "malnutrition",
+    "pos": "n.",
+    "meaning": "栄養不良；栄養失調",
+    "example": "Malnutrition remains a major problem in conflict zones, where food supplies are frequently disrupted.",
+    "translation": "紛争地域では食糧供給が頻繁に途絶えるため、栄養不良が依然として深刻な問題となっている。",
+    "etymology": "mal-「悪い」+ nutrition「栄養」→ 必要な栄養素が不足または偏った状態",
+    "derivatives": [
+      "malnourished (adj.)",
+      "malnutrition rate",
+      "undernutrition",
+      "food insecurity"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 140,
+    "word": "reaction",
+    "pos": "n.",
+    "meaning": "反応；反発；化学反応",
+    "example": "An allergic reaction occurs when the immune system overreacts to a normally harmless substance.",
+    "translation": "アレルギー反応は、免疫系が通常は無害な物質に過剰反応した際に起こる。",
+    "etymology": "re-「戻る」+ action「行動」→ 刺激に対して引き起こされる応答",
+    "derivatives": [
+      "react (v.)",
+      "overreact (v.)",
+      "chemical reaction",
+      "immune reaction"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 141,
+    "word": "exposure",
+    "pos": "n.",
+    "meaning": "さらされること；露出；暴露",
+    "example": "Prolonged exposure to air pollution increases the risk of respiratory diseases significantly.",
+    "translation": "大気汚染への長期間のさらされは、呼吸器疾患のリスクを大幅に高める。",
+    "etymology": "ex-「外へ」+ posure「置かれた状態」→ 外に置かれ、何かにさらされている状態",
+    "derivatives": [
+      "expose (v.)",
+      "exposed (adj.)",
+      "overexposure (n.)"
+    ],
+    "topic": "Health Bay",
+    "topicJp": "健康・人口",
+    "day": 15
+  },
+  {
+    "id": 142,
+    "word": "factor",
+    "pos": "n.",
+    "meaning": "要因；因子",
+    "example": "Several factors, including wage levels and working conditions, influence job satisfaction among employees.",
+    "translation": "賃金水準や労働条件を含む複数の要因が、従業員の職務満足度に影響を与える。",
+    "etymology": "fact-「作られた」→ 結果を引き起こす作り手・要因",
+    "derivatives": [
+      "factors (pl.)",
+      "factor in",
+      "contributing factor",
+      "risk factor"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  },
+  {
+    "id": 143,
+    "word": "ethical",
+    "pos": "adj.",
+    "meaning": "倫理的な；道義的な",
+    "example": "The ethical implications of facial recognition technology have sparked intense debate worldwide.",
+    "translation": "顔認識技術の倫理的含意は、世界的に激しい議論を巻き起こしている。",
+    "etymology": "ethos（ギリシャ語「慣習・性格」）→ 社会的に正しい行動規範に関わる",
+    "derivatives": [
+      "ethics (n.)",
+      "ethically (adv.)",
+      "unethical (adj.)",
+      "bioethics (n.)"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  },
+  {
+    "id": 144,
+    "word": "implication",
+    "pos": "n.",
+    "meaning": "含意；影響；示唆",
+    "example": "The implications of automation for employment are still difficult to predict with precision.",
+    "translation": "自動化が雇用に与える影響は、いまだ正確に予測することが難しい。",
+    "etymology": "im-「中に」+ plicare「折り重ねる」→ 中に折り畳まれた意味・影響",
+    "derivatives": [
+      "imply (v.)",
+      "implicit (adj.)",
+      "implicitly (adv.)",
+      "ramification (n.)"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  },
+  {
+    "id": 145,
+    "word": "contradiction",
+    "pos": "n.",
+    "meaning": "矛盾；反論",
+    "example": "There is a fundamental contradiction between promoting economic growth and reducing carbon emissions simultaneously.",
+    "translation": "経済成長の促進と炭素排出削減を同時に追うことには根本的な矛盾がある。",
+    "etymology": "contra-「反対に」+ dict「言う」→ 反対のことを言う・矛盾する状態",
+    "derivatives": [
+      "contradict (v.)",
+      "contradictory (adj.)",
+      "paradox (n.)"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  },
+  {
+    "id": 146,
+    "word": "interpretation",
+    "pos": "n.",
+    "meaning": "解釈；通訳",
+    "example": "Different interpretations of the same economic data can lead to very different policy conclusions.",
+    "translation": "同じ経済データへの異なる解釈が、大きく異なる政策上の結論につながることがある。",
+    "etymology": "inter-「間に」+ pret「交渉する人」→ 異なるものの間に立って意味を伝える",
+    "derivatives": [
+      "interpret (v.)",
+      "interpreter (n.)",
+      "misinterpret (v.)",
+      "reinterpret (v.)"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  },
+  {
+    "id": 147,
+    "word": "hence",
+    "pos": "adv.",
+    "meaning": "それゆえ；したがって",
+    "example": "The birth rate has fallen sharply, and hence the government must reform its pension system urgently.",
+    "translation": "出生率が急落しており、それゆえ政府は年金制度を早急に改革しなければならない。",
+    "etymology": "hin（古英語「ここから」）→ この理由・この場所から導かれる結論",
+    "derivatives": [
+      "therefore",
+      "consequently",
+      "thus",
+      "as a result"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  },
+  {
+    "id": 148,
+    "word": "deviation",
+    "pos": "n.",
+    "meaning": "逸脱；偏差",
+    "example": "A significant deviation from expected norms in economic data often signals an underlying structural problem.",
+    "translation": "経済データにおける期待される基準からの大きな逸脱は、しばしば根本的な構造的問題を示唆する。",
+    "etymology": "de-「離れて」+ via「道」→ 正しい道から外れること・外れた量",
+    "derivatives": [
+      "deviate (v.)",
+      "deviant (adj.)",
+      "standard deviation",
+      "norm (n.)"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  },
+  {
+    "id": 149,
+    "word": "infrastructure",
+    "pos": "n.",
+    "meaning": "インフラ；基盤整備",
+    "example": "Investing in digital infrastructure is crucial for bridging the economic gap between urban and rural areas.",
+    "translation": "デジタルインフラへの投資は、都市部と農村部の経済格差を縮小する上で不可欠である。",
+    "etymology": "infra-「下に」+ structure「構造」→ 社会の下支えとなる基盤的な構造物・制度",
+    "derivatives": [
+      "infrastructural (adj.)",
+      "public infrastructure",
+      "digital infrastructure"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  },
+  {
+    "id": 150,
+    "word": "empirical",
+    "pos": "adj.",
+    "meaning": "実証的な；経験的な",
+    "example": "Empirical evidence from multiple countries suggests that higher minimum wages do not necessarily increase unemployment.",
+    "translation": "複数の国からの実証的証拠は、最低賃金の引き上げが必ずしも失業率を上昇させるわけではないことを示唆している。",
+    "etymology": "empeiria（ギリシャ語「経験」）→ 理論でなく実際の観察・実験に基づく",
+    "derivatives": [
+      "empirically (adv.)",
+      "empiricism (n.)",
+      "evidence-based (adj.)"
+    ],
+    "topic": "Method Lab",
+    "topicJp": "分析・方法論",
+    "day": 16
+  }
+]
